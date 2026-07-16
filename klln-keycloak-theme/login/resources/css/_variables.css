@@ -1,0 +1,95 @@
+:root{
+    --primary-color: #1551aa;
+    --primary-color-hover: #123d7d;
+
+    --dash-container-width: 970px;
+    --secondary-font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+.light-mode{
+    --body-background-color: #F9FAFF;
+
+    --line-color: #D7DBDF;
+
+    --body-text-color: #5f5c5c;
+    --header-text-color: #1e1e1e;
+
+    --nav-color: #edf2fc;
+    --nav-logo: #0052CC;
+
+    --link-color: #1551aa;
+    --link-color-hover: #123d7d;
+
+    --card-bg-color: #FFFFFF;
+
+    --input-bg-color: #FFFFFF;
+    --input-border-color: #D7DCE1;
+    --input-text-color: #1e1e1e;
+
+    
+    /* Custom Variables */
+    --btn-outline-primary-color: var(--primary-color);
+    --btn-outline-primary-hover-text: #ffffff;
+
+    --hero-img-wrapper-bg: rgba(224, 233, 250, 0.5);
+
+    --footer-background-color: #f2f5fd;
+    --footer-border-top: rgba(0, 82, 204, 0.5);
+
+    --dash-nav-text: #1551aa;
+    --dash-nav-active-bg: #edf2fc;
+    --dash-nav-active-text: #1551aa;
+
+    --scroll-bar-color: #8F9AA3;
+    --body-scroll-bar-color: #8F9AA3;
+
+    --dropdown-item-hover-bg-color: #ffffff;
+    --table-hover-bg-color: #ffffff;
+
+    --logo-bg: #ECF1FC;
+}
+
+.dark-mode{
+    --body-background-color: #0C151D;
+
+    --line-color: #31343D;
+
+    --body-text-color: rgba(255, 255, 255, 0.8);
+    --header-text-color: #ffffff;
+
+    --nav-color: #0C151D;
+    --nav-logo: #FFFFFF;
+
+    /* --link-color: #4b86dc; */
+    /* --link-color-hover: #2868c6; */
+    --link-color: #FFFFFF;
+    --link-color-hover: #fcf5f5;
+
+    --card-bg-color: #121F2B;
+
+    --input-bg-color: #202c37;
+    --input-border-color: #202c37;
+    --input-text-color: #ffffff;
+
+    
+    /* Custom Variables */
+    --btn-outline-primary-color: #ffffff;
+    --btn-outline-primary-hover-text: var(--primary-color);
+    
+    --hero-img-wrapper-bg: rgba(36, 61, 86, 0.5);
+
+    --footer-background-color: #121F2B;
+    --footer-border-top: #3C6690;
+
+    --dash-nav-text: var(--body-text-color);
+    --dash-nav-active-bg: #1551aa;
+    --dash-nav-active-text: #ffffff;
+    
+    --scroll-bar-color: #424a57;
+    --body-scroll-bar-color: #424a57;
+
+    --dropdown-item-hover-bg-color: #060A0E;
+    --table-hover-bg-color: #060A0E;
+
+    --logo-bg: #1551aa;
+}
